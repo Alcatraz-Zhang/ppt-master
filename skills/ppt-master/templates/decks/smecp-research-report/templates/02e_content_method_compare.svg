@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1280" height="720" viewBox="0 0 1280 720"
+  data-pptx-master="smecp_master" data-pptx-master-name="SMECP Research Master"
+  data-pptx-layout="smecp_method_compare" data-pptx-layout-name="SMECP Method Comparison">
+  <rect id="smecp-master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="smecp-master-border" x="1" y="1" width="1278" height="718" fill="none"
+    stroke="#004C93" stroke-width="2" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="smecp-master-footer" x="0" y="677" width="1280" height="43" fill="#004C93"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <text id="smecp-master-website" x="24" y="705" fill="#FFFFFF"
+    font-family="Calibri, Microsoft YaHei, sans-serif" font-size="15"
+    data-pptx-layer="master" data-pptx-editable="false">smecp-lab.ecust.edu.cn</text>
+  <text id="smecp-master-email" x="640" y="705" text-anchor="middle" fill="#FFFFFF"
+    font-family="Calibri, Microsoft YaHei, sans-serif" font-size="15"
+    data-pptx-layer="master" data-pptx-editable="false">zy.zhang@mail.ecust.edu.cn</text>
+
+  <rect id="method-compare-brand-block" x="912" y="0" width="368" height="98" fill="#004C93"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <image id="method-compare-brand-logo" x="922" y="7" width="84" height="84"
+    href="../images/smecp_lab_logo.png" preserveAspectRatio="xMidYMid meet"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="method-compare-brand-wordmark" x="1020" y="31" fill="#FFFFFF"
+    font-family="Bahnschrift Condensed, Arial Narrow, sans-serif" font-size="17"
+    data-pptx-layer="layout" data-pptx-editable="false">Key Laboratory of Smart<tspan x="1020" dy="21">Manufacturing in Energy</tspan><tspan x="1020" dy="21">Chemical Process</tspan></text>
+  <rect id="method-compare-title-rule" x="0" y="94" width="912" height="4" fill="#004C93"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="method-compare-row-1" x="36" y="134" width="1208" height="142" rx="18"
+    fill="#F5F7FA" stroke="#D6DEE8" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="method-compare-row-2" x="36" y="304" width="1208" height="142" rx="18"
+    fill="#DFE4F2" stroke="#C8D4E2" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="method-compare-row-3" x="36" y="474" width="1208" height="142" rx="18"
+    fill="#F5F7FA" stroke="#D6DEE8" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="method-compare-label-block-1" x="36" y="134" width="112" height="142" rx="18" fill="#004C93"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="method-compare-label-block-2" x="36" y="304" width="112" height="142" rx="18" fill="#00518E"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="method-compare-label-block-3" x="36" y="474" width="112" height="142" rx="18" fill="#C00000"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="method-compare-label-1" x="92" y="220" text-anchor="middle" fill="#FFFFFF"
+    font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">A</text>
+  <text id="method-compare-label-2" x="92" y="390" text-anchor="middle" fill="#FFFFFF"
+    font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">B</text>
+  <text id="method-compare-label-3" x="92" y="560" text-anchor="middle" fill="#FFFFFF"
+    font-family="Segoe UI, sans-serif" font-size="32" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">C</text>
+
+  <g id="method-compare-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="36 20 840 58">
+    <text id="method-compare-title-carrier" data-pptx-carrier="true"
+      x="36" y="62" fill="#1F2A44"
+      font-family="Microsoft YaHei, 微软雅黑, sans-serif"
+      font-size="32" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="method-compare-slot-1" data-pptx-placeholder="object" data-pptx-idx="1"
+    data-pptx-bounds="176 156 1036 94">
+    <text id="method-compare-carrier-1" data-pptx-carrier="true"
+      x="176" y="191" fill="#1F2A44"
+      font-family="Microsoft YaHei, 微软雅黑, sans-serif" font-size="20">{{METHOD_1}}</text>
+  </g>
+  <g id="method-compare-slot-2" data-pptx-placeholder="object" data-pptx-idx="2"
+    data-pptx-bounds="176 326 1036 94">
+    <text id="method-compare-carrier-2" data-pptx-carrier="true"
+      x="176" y="361" fill="#1F2A44"
+      font-family="Microsoft YaHei, 微软雅黑, sans-serif" font-size="20">{{METHOD_2}}</text>
+  </g>
+  <g id="method-compare-slot-3" data-pptx-placeholder="object" data-pptx-idx="3"
+    data-pptx-bounds="176 496 1036 94">
+    <text id="method-compare-carrier-3" data-pptx-carrier="true"
+      x="176" y="531" fill="#1F2A44"
+      font-family="Microsoft YaHei, 微软雅黑, sans-serif" font-size="20">{{METHOD_3}}</text>
+  </g>
+  <g id="method-compare-slide-number-slot" data-pptx-placeholder="slide-number" data-pptx-idx="4"
+    data-pptx-bounds="1194 685 62 24">
+    <text id="method-compare-slide-number-carrier" data-pptx-carrier="true"
+      x="1256" y="705" text-anchor="end" fill="#FFFFFF"
+      font-family="Segoe UI, sans-serif" font-size="15">{{PAGE_NUM}}</text>
+  </g>
+</svg>
